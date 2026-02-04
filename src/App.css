@@ -1,0 +1,81 @@
+/* App.css */
+
+/* Overall app container */
+.app {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #494242;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+}
+
+/* Add task section */
+.addTask {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.addTask input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+}
+
+.addTask input:focus {
+  border-color: #4CAF50;
+}
+
+.addTask button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.addTask button:hover {
+  background-color: #45a049;
+}
+
+/* Task list */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Each task component */
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  background-color: #f3f3f3;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.task button {
+  background-color: #ff4d4f;
+  border: none;
+  padding: 5px 10px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.task button:hover {
+  background-color: #e04444;
+}
